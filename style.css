@@ -1,0 +1,150 @@
+@charset "utf-8";
+
+/* ページ全体共通スタイル */
+
+body {
+
+    font-family: Helvetica, Arial, sans-serif;
+
+    font-size: 16px;
+
+    line-height: 1.75;
+
+    margin: 0;
+
+    background-color: #1a1a1a;
+
+    color: #333;
+
+}
+
+/* ヘッダーエリア */
+
+.header {
+
+    padding: 30px 40px;
+
+    background-color: #b82601;
+
+    color: white;
+
+}
+
+.title {
+
+    font-family: Futura, "Century Gothic", sans-serif;
+
+    font-size: 34px;
+
+    font-weight: bold;
+
+    letter-spacing: 0.1em;
+
+    margin: 0;
+
+}
+
+.subtitle {
+
+    opacity: 0.8;
+
+    margin-top: 8px;
+
+}
+
+/* メインコンテンツ */
+
+.main {
+
+    padding: 60px 40px;
+
+    background-color: #fff;
+
+}
+
+.main h1 {
+
+    font-size: 52px;
+
+    text-align: right;
+
+    color: rgba(0, 0, 0, 0.35);
+
+    border-bottom: 4px solid rgba(0, 0, 0, 0.15);
+
+    margin-top: 0;
+
+}
+
+h3 {
+
+    color: #b82601;
+
+    margin-bottom: 10px;
+
+
+p {
+
+    margin-top: 0;
+
+    margin-bottom: 16px;
+
+}
+
+/* Flex 観光スポットカード横並び */
+
+.spot-list {
+
+    display: flex;
+
+    gap: 1.2em;
+
+    margin: 35px 0;
+
+}
+
+.spot-card {
+
+    flex: 1;
+
+    padding: 22px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+
+}
+
+.spot-card h4 {
+
+    color: #b82601;
+
+    margin: 0 0 8px;
+
+}
+
+/* 補助クラス */
+
+.blue {
+    color: #2468d0;
+}
+
+.red {
+    color: #b82601;
+}
+
+.thin {
+    opacity: 0.65;
+}
+
+/* フッター */
+
+.footer {
+
+    padding: 30px 40px;
+
+    background-color: #000;
+
+    color: white;
+
+}
